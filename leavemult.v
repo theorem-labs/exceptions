@@ -126,9 +126,9 @@ Qed.
 *)
 
 
-Let subtree_ersatz (t' t : nat_tree) := Has_Zero t' -> Has_Zero t.
+#[local] Definition subtree_ersatz (t' t : nat_tree) := Has_Zero t' -> Has_Zero t.
 
-Let kappa (t t' : nat_tree) := forall n' : nat, n' = leavemult t' -> SPECIF t.
+#[local] Definition kappa (t t' : nat_tree) := forall n' : nat, n' = leavemult t' -> SPECIF t.
 
 Theorem cpsalgo : forall t : nat_tree, SPECIF t.
 
