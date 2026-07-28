@@ -1,1 +1,10 @@
 leavemult.ml*
+Makefile.coq*
+*.vo
+*.vok
+*.vos
+*.glob
+.*.aux
+*.cm*
+*.o
+*.a
